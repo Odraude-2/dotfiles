@@ -1,0 +1,126 @@
+{
+    "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+    "logo": {
+        "padding": {
+            "top": 1,
+            "right": 3
+        }
+    },
+    "display": {
+        "separator": " » ",
+        "color": {
+            "separator": "magenta"
+        },
+        "percent": {
+            "type": 3
+        }
+    },
+    "modules": [
+        {
+            "type": "title",
+            "color": {
+                "user": "magenta",
+                "at": "default",
+                "host": "blue"
+            }
+        },
+        {
+            "type": "separator",
+            "string": "─"
+        },
+        {
+            "type": "os",
+            "key": "󰣇 OS",
+            "keyColor": "magenta"
+        },
+        {
+            "type": "host",
+            "key": "󰌢 Host",
+            "keyColor": "magenta"
+        },
+        {
+            "type": "kernel",
+            "key": " Kernel",
+            "keyColor": "magenta"
+        },
+        {
+            "type": "uptime",
+            "key": "󰅐 Uptime",
+            "keyColor": "magenta"
+        },
+        {
+            "type": "packages",
+            "key": "󰏖 Packages",
+            "keyColor": "magenta"
+        },
+        {
+            "type": "break"
+        },
+        {
+            "type": "de",
+            "key": "󰧨 Desktop",
+            "keyColor": "cyan"
+        },
+        {
+            "type": "terminal",
+            "key": " Terminal",
+            "keyColor": "cyan"
+        },
+        {
+            "type": "shell",
+            "key": " Shell",
+            "keyColor": "cyan"
+        },
+        {
+            "type": "break"
+        },
+        {
+            "type": "cpu",
+            "key": "󰍛 CPU",
+            "keyColor": "blue"
+        },
+        {
+            "type": "gpu",
+            "key": "󰢮 GPU",
+            "keyColor": "blue"
+        },
+        {
+            "type": "memory",
+            "key": " Memory",
+            "keyColor": "blue"
+        },
+        {
+            "type": "disk",
+            "key": "󰋊 Disk",
+            "folders": "/",
+            "keyColor": "blue"
+        },
+        {
+            "type": "break"
+        },
+        {
+            "type": "localip",
+            "key": "󰩟 Local IP",
+            "compact": true,
+            "keyColor": "green"
+        },
+        {
+            "type": "publicip",
+            "key": "󰩠 Public IP",
+            "timeout": 1500,
+            "keyColor": "green"
+        },
+        {
+            "type": "media",
+            "key": "󰝚 Media",
+            "keyColor": "yellow"
+        },
+        {
+            "type": "break"
+        },
+        {
+            "type": "colors",
+            "symbol": "circle"
+        }
+    ]
+}
